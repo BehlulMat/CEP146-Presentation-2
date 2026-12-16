@@ -35,7 +35,7 @@ Our goal is to understand how AI can support student learning without replacing 
 
 ## YouTube Presentation
 
-Public video link: Pending
+https://youtu.be/bpPomNsxRDg?si=vbXu9BcccJwCWjhL
 
 ## Discussion Question
 
